@@ -1,0 +1,342 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#fbf8f4">
+  <meta name="description" content="MELLOWDAY — мой case study о создании цифрового опыта для вымышленной кофейни: идея, дизайн, интерактивность, WebGL, адаптивность и тестирование.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="MELLOWDAY — Digital café experience">
+  <meta property="og:description" content="Как я превратил идею кофейни в интерактивный цифровой опыт.">
+  <meta property="og:image" content="assets/images/desktop-menu.png">
+  <title>MELLOWDAY — Digital café experience · Case Study</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="static/css/styles.css">
+  <script type="module" src="static/js/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+  <div class="page-progress" aria-hidden="true"><span id="page-progress-fill"></span></div>
+
+  <header class="site-header" id="top">
+    <a class="brand" href="#top" aria-label="MELLOWDAY — в начало">
+      <span class="brand-mark" aria-hidden="true">m.</span>
+      <span class="brand-copy"><strong>MELLOWDAY</strong><small>CASE STUDY · 2026</small></span>
+    </a>
+    <nav class="main-nav" aria-label="Навигация по кейсу">
+      <a href="#story">История</a>
+      <a href="#experience">Опыт</a>
+      <a href="#process">Процесс</a>
+      <a href="#results">Результаты</a>
+    </nav>
+    <a class="header-link" href="https://gitsirop.github.io/mellowday/" target="_blank" rel="noopener noreferrer">
+      Открыть проект <span aria-hidden="true">↗</span>
+    </a>
+  </header>
+
+  <main id="main">
+    <section class="hero section-wrap" aria-labelledby="hero-title">
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span class="sparkle" aria-hidden="true">✳</span> DIGITAL EXPERIENCE / INDEPENDENT PROJECT</p>
+        <p class="hero-pretitle">Маленькая пауза для большого настроения</p>
+        <h1 id="hero-title">MELLOWDAY<span class="title-period">.</span></h1>
+        <div class="hero-bottomline">
+          <p class="hero-description">Я превратил идею кофейни в интерактивный цифровой опыт — с меню, корзиной, мягким glass-интерфейсом и процедурным 3D-молоком.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="https://gitsirop.github.io/mellowday/" target="_blank" rel="noopener noreferrer">Посмотреть сайт <span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="#story">Изучить кейс <span aria-hidden="true">↓</span></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal" aria-label="Превью сайта MELLOWDAY на компьютере и телефоне">
+        <div class="hero-glow hero-glow-one" aria-hidden="true"></div>
+        <div class="hero-glow hero-glow-two" aria-hidden="true"></div>
+        <figure class="hero-desktop-shot">
+          <img src="assets/images/desktop-menu.png" alt="Главный экран MELLOWDAY на компьютере: милкшейк Strawberry Cloud и карусель меню" fetchpriority="high">
+          <figcaption><span class="live-dot"></span> DESKTOP EXPERIENCE</figcaption>
+        </figure>
+        <figure class="hero-phone-shot">
+          <img src="assets/images/mobile-menu.png" alt="Мобильная версия главного экрана MELLOWDAY" loading="lazy">
+          <figcaption>MOBILE VIEW</figcaption>
+        </figure>
+        <div class="hero-sticker"><span>MADE TO</span><strong>FEEL GOOD</strong><i aria-hidden="true">♡</i></div>
+      </div>
+
+      <div class="hero-meta reveal">
+        <span>Мой второй проект для портфолио</span>
+        <span>Декабрь 2026</span>
+        <span>Концепт сайта для кофейни</span>
+      </div>
+    </section>
+
+    <section class="metric-strip section-wrap reveal" aria-label="Кратко о проекте">
+      <div class="metric"><strong>1–2</strong><span>недели разработки</span></div>
+      <div class="metric"><strong>09</strong><span>позиций в меню</span></div>
+      <div class="metric"><strong>03</strong><span>основных раздела</span></div>
+      <div class="metric"><strong>0</strong><span>runtime-зависимостей npm</span></div>
+    </section>
+
+    <section class="section-wrap story-section section-space" id="story" aria-labelledby="story-title">
+      <div class="section-heading reveal">
+        <p class="eyebrow"><span class="sparkle" aria-hidden="true">✳</span> 01 / THE IDEA</p>
+        <h2 id="story-title">От простой витрины<br>к <em>цифровому опыту.</em></h2>
+      </div>
+      <div class="story-grid">
+        <div class="story-main glass-card reveal">
+          <span class="micro-label">С ЧЕГО ВСЁ НАЧАЛОСЬ</span>
+          <p class="story-lead">Я хотел создать второй проект для портфолио и показать не только красивую страницу, но и то, как digital-решение может закрыть понятную задачу бизнеса.</p>
+          <p>Сначала я выбирал между сайтами для барбершопа, кофейни и клининга. В итоге остановился на кофейне: на таком примере можно раскрыть и визуальную часть, и каталог, и сценарий выбора продукта, и корзину.</p>
+          <p>Изначально я собирался сделать обычный лендинг. Но затем решил отойти от формата «просто рассказать о заведении» и построить концепцию вокруг пользовательской проблемы — спешки и очередей у кассы.</p>
+        </div>
+        <aside class="story-aside reveal">
+          <div class="aside-quote"><span aria-hidden="true">“</span><p>У человека должно быть время спокойно посмотреть меню, подумать и выбрать то, что ему действительно хочется.</p></div>
+          <p class="aside-note">Так появилась идея MELLOWDAY: маленькая пауза, которую можно сделать ещё до посещения кофейни.</p>
+        </aside>
+      </div>
+      <div class="problem-solution reveal">
+        <article class="problem-card">
+          <span class="step-label">01 — ПРОБЛЕМА</span>
+          <h3>Очередь у кассы</h3>
+          <p>Когда за спиной ждут другие люди, сложно не торопиться, изучить ассортимент и спокойно принять решение.</p>
+        </article>
+        <div class="problem-arrow" aria-hidden="true">→</div>
+        <article class="solution-card">
+          <span class="step-label">02 — МОЁ РЕШЕНИЕ</span>
+          <h3>Выбор без спешки</h3>
+          <p>Цифровое меню даёт возможность заранее изучить продукты, собрать корзину и подготовиться к заказу в удобном темпе.</p>
+        </article>
+      </div>
+      <p class="small-disclaimer reveal">Важно: MELLOWDAY — демонстрационный frontend-прототип. Он показывает сценарий выбора и корзины, но пока не принимает реальные заказы и платежи.</p>
+    </section>
+
+    <section class="section-wrap concept-section section-space" aria-labelledby="concept-title">
+      <div class="concept-top reveal">
+        <div>
+          <p class="eyebrow"><span class="sparkle" aria-hidden="true">✳</span> 02 / ART DIRECTION</p>
+          <h2 id="concept-title">Вкус, который<br><em>чувствуется визуально.</em></h2>
+        </div>
+        <p class="concept-intro">Я хотел, чтобы интерфейс ощущался мягким и спокойным. Не просто пастельным, а почти тактильным — словно каждый элемент можно слегка коснуться.</p>
+      </div>
+      <div class="concept-grid">
+        <article class="concept-card concept-card-large reveal">
+          <div class="concept-art concept-art-milk" aria-hidden="true"><span class="art-orb orb-pink"></span><span class="art-orb orb-cream"></span><span class="art-glass-shape"></span><span class="art-drop drop-one"></span><span class="art-drop drop-two"></span></div>
+          <div class="concept-card-copy"><span class="micro-label">01 / COLOR & MOOD</span><h3>Молочная палитра</h3><p>Я оттолкнулся от привычных вкусов клубники и банана, но не стал окрашивать весь сайт в красный или жёлтый. Милкшейк — это фрукты, смешанные с молоком, поэтому молочная основа стала естественным визуальным решением: она смягчает яркие вкусы и оставляет место для акцентов.</p></div>
+        </article>
+        <article class="concept-card reveal">
+          <div class="concept-art concept-art-glass" aria-hidden="true"><div class="glass-tile tile-a"></div><div class="glass-tile tile-b"></div><div class="glass-tile tile-c"></div><div class="glass-shine"></div></div>
+          <div class="concept-card-copy"><span class="micro-label">02 / MATERIAL</span><h3>Liquid glass</h3><p>Полупрозрачные панели, тонкие границы, размытие и мягкие тени создают ощущение глубины, не перегружая композицию. Я выбрал liquid glass ещё и за современный визуальный язык, который делает интерфейс актуальнее.</p></div>
+        </article>
+        <article class="concept-card reveal">
+          <div class="concept-art concept-art-shapes" aria-hidden="true"><span class="shape-circle"></span><span class="shape-pill"></span><span class="shape-ring"></span><span class="shape-star">✳</span></div>
+          <div class="concept-card-copy"><span class="micro-label">03 / FORM</span><h3>Сглаженные формы</h3><p>Скругления и окружности повторяются в карточках, кнопках, подписях и навигации. Я старался убрать ощущение резких переходов.</p></div>
+        </article>
+      </div>
+      <div class="type-note reveal"><span class="type-sample">Aa</span><div><span class="micro-label">TYPOGRAPHY & TONE</span><p>Крупные выразительные заголовки балансируют с лёгкими подписями и короткими микротекстами. Английские фразы работают как часть настроения бренда, а основной пользовательский контент остаётся на русском.</p></div></div>
+      <p class="inspiration-note reveal"><strong>Мой необычный старт.</strong> Идея началась с наброска лендинга для популярного продукта. Когда я понял, что простой лендинг не покажет весь потенциал digital-услуги для бизнеса, я полностью пересобрал концепцию — так появился MELLOWDAY. Готовых сайтов-референсов я не использовал: визуальный язык складывался из моих собственных эскизов и итераций.</p>
+    </section>
+
+    <section class="section-wrap experience-section section-space" id="experience" aria-labelledby="experience-title">
+      <div class="section-heading reveal">
+        <p class="eyebrow"><span class="sparkle" aria-hidden="true">✳</span> 03 / USER EXPERIENCE</p>
+        <h2 id="experience-title">Интерфейс, в котором<br><em>есть что исследовать.</em></h2>
+        <p class="section-lead">Я построил опыт вокруг трёх основных разделов: меню, корзина и контакты. Каждый из них решает свою задачу, но вместе они воспринимаются как единый продукт.</p>
+      </div>
+      <div class="experience-list">
+        <article class="experience-row reveal">
+          <div class="experience-number">01</div>
+          <div class="experience-copy"><span class="micro-label">MENU / PRODUCT DISCOVERY</span><h3>Меню с живой подачей</h3><p>Я собрал девять позиций — шесть милкшейков и три булочки. Автоматическая карусель циклически меняет главный продукт, а пользователь может выбрать позицию вручную, поставить движение на паузу и управлять лентой с клавиатуры.</p><div class="tag-row"><span>9 продуктов</span><span>Автокарусель</span><span>Клавиатура</span></div></div>
+          <div class="experience-visual experience-visual-menu"><img src="assets/images/desktop-menu.png" alt="Каталог MELLOWDAY на экране компьютера" loading="lazy"></div>
+        </article>
+        <article class="experience-row experience-row-reverse reveal">
+          <div class="experience-number">02</div>
+          <div class="experience-copy"><span class="micro-label">MAGNIFIER / PRODUCT DETAIL</span><h3>Прозрачная лупа</h3><p>Одна из самых заметных деталей — круговая лупа на главном продукте. Увеличенная копия фотографии следует за указателем, помогая рассмотреть детали. Я отдельно настраивал синхронизацию, плавное затухание и паузу карусели на время взаимодействия.</p><div class="tag-row"><span>Pointer tracking</span><span>Плавное затухание</span><span>Синхронизация</span></div></div>
+          <div class="experience-visual experience-visual-phone"><img src="assets/images/mobile-menu.png" alt="Мобильная подача главного продукта" loading="lazy"></div>
+        </article>
+        <article class="experience-row reveal">
+          <div class="experience-number">03</div>
+          <div class="experience-copy"><span class="micro-label">WEBGL / MOTION</span><h3>Процедурное 3D-молоко</h3><p>Для широкой версии я создал процедурный WebGL-эффект: объёмный всплеск, капли, блики и цикл движения. Если браузер не может создать WebGL-контекст, включается локальное PNG-изображение с прозрачностью. На мобильных устройствах тяжёлый 3D-слой отключён ради производительности.</p><div class="tag-row"><span>WebGL 1.0</span><span>PNG fallback</span><span>Reduced motion</span></div></div>
+          <div class="experience-visual experience-visual-splash"><div class="splash-art" aria-hidden="true"><span class="splash-center"></span><i class="splash-drop s1"></i><i class="splash-drop s2"></i><i class="splash-drop s3"></i><i class="splash-drop s4"></i><i class="splash-drop s5"></i></div><span class="visual-caption">MOTION LAYER / DESKTOP</span></div>
+        </article>
+        <article class="experience-row experience-row-reverse reveal">
+          <div class="experience-number">04</div>
+          <div class="experience-copy"><span class="micro-label">CART / FLOW</span><h3>Корзина без лишних шагов</h3><p>Корзина собирает выбранные продукты, считает количество и итоговую стоимость. Я добавил пустое состояние, итоговую сводку и демонстрационную форму заявки. Состояние хранится в памяти вкладки и не сохраняется после перезагрузки.</p><div class="tag-row"><span>Состояние корзины</span><span>Итоговая сумма</span><span>Demo form</span></div></div>
+          <div class="experience-visual experience-visual-cart"><img src="assets/images/desktop-cart.png" alt="Экран корзины MELLOWDAY на компьютере" loading="lazy"></div>
+        </article>
+        <article class="experience-row reveal">
+          <div class="experience-number">05</div>
+          <div class="experience-copy"><span class="micro-label">CONTACTS / BRAND SPACE</span><h3>Контакты и большой футер</h3><p>Последний экран завершает историю бренда: карта-заглушка, будущие контакты, социальные ссылки и крупная подпись MELLOWDAY. Я специально оставил демонстрационные данные очевидными, чтобы не создавать впечатление реального заведения.</p><div class="tag-row"><span>Контактный экран</span><span>Map placeholder</span><span>Brand footer</span></div></div>
+          <div class="experience-visual experience-visual-footer"><img src="assets/images/desktop-contacts.png" alt="Экран контактов и футера MELLOWDAY" loading="lazy"></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section-wrap responsive-section section-space" aria-labelledby="responsive-title">
+      <div class="responsive-heading reveal">
+        <div><p class="eyebrow"><span class="sparkle" aria-hidden="true">✳</span> 04 / RESPONSIVE DESIGN</p><h2 id="responsive-title">Один характер.<br><em>Разные сценарии.</em></h2></div>
+        <p>Я не стал просто уменьшать десктопную страницу. На телефоне композиция перестраивается: продукт становится главным визуальным элементом, а навигация и каталог адаптируются под вертикальный экран.</p>
+      </div>
+      <div class="device-gallery">
+        <figure class="device-shot device-shot-tall reveal"><button class="image-open" type="button" data-full="assets/images/mobile-menu.png" data-caption="Мобильная версия — главный экран и выбор продукта"><img src="assets/images/mobile-menu.png" alt="Мобильная версия: главный продукт и нижняя навигация" loading="lazy"></button><figcaption><span>01</span> MENU / MOBILE</figcaption></figure>
+        <figure class="device-shot device-shot-tall reveal"><button class="image-open" type="button" data-full="assets/images/mobile-cart.png" data-caption="Мобильная версия — корзина"><img src="assets/images/mobile-cart.png" alt="Мобильная версия: экран корзины" loading="lazy"></button><figcaption><span>02</span> CART / MOBILE</figcaption></figure>
+        <figure class="device-shot device-shot-tall reveal"><button class="image-open" type="button" data-full="assets/images/mobile-contacts.png" data-caption="Мобильная версия — контакты и футер"><img src="assets/images/mobile-contacts.png" alt="Мобильная версия: экран контактов и футер" loading="lazy"></button><figcaption><span>03</span> CONTACTS / MOBILE</figcaption></figure>
+      </div>
+      <div class="responsive-details glass-card reveal">
+        <div><span class="micro-label">BREAKPOINT STRATEGY</span><h3>Не просто масштабирование</h3></div>
+        <p>В проекте отдельно заданы режимы планшета и телефона. Декоративный слой молока может работать как облегчённый fallback, а сам WebGL-рендерер включается только на широких экранах от 1024 CSS px. При `prefers-reduced-motion` автоматическое движение сокращается.</p>
+      </div>
+    </section>
+
+    <section class="section-wrap process-section section-space" id="process" aria-labelledby="process-title">
+      <div class="section-heading reveal">
+        <p class="eyebrow"><span class="sparkle" aria-hidden="true">✳</span> 05 / BUILD PROCESS</p>
+        <h2 id="process-title">Я управлял процессом,<br><em>а не принимал код на веру.</em></h2>
+      </div>
+      <div class="process-grid">
+        <div class="process-story glass-card reveal">
+          <span class="micro-label">MY ROLE</span>
+          <h3>Project lead<br>и арт-директор</h3>
+          <p>Я выступал руководителем проекта и отвечал за концепцию, визуальное направление, UX и финальное качество. Я формулировал задачи для ИИ, продумывал детали дизайна и проверял каждую значимую итерацию.</p>
+          <p>В качестве основного инструмента я использовал ChatGPT, в особенности GPT-6 Luna (Think Harder). После генерации кода я запускал сайт локально, проходил пользовательские сценарии, фиксировал баги и возвращал ИИ конкретную сводку по исправлениям.</p>
+          <div class="process-stamp"><span>IDEA</span><b>→</b><span>BRIEF</span><b>→</b><span>QA</span><b>→</b><span>REFINE</span></div>
+        </div>
+        <div class="process-steps reveal">
+          <article><span>01</span><div><h4>Концепция и постановка задачи</h4><p>Я определял бизнес-сценарий, визуальный язык и список функций.</p></div></article>
+          <article><span>02</span><div><h4>Реализация итерациями</h4><p>ИИ готовил кодовые изменения по моим техническим и визуальным требованиям.</p></div></article>
+          <article><span>03</span><div><h4>Локальное тестирование</h4><p>Я проверял интерфейс в браузере, воспроизводил ошибки и собирал замечания.</p></div></article>
+          <article><span>04</span><div><h4>Доработка и деплой</h4><p>После исправлений я проверял итоговую сборку и опубликовал её через GitHub Pages.</p></div></article>
+        </div>
+      </div>
+
+      <div class="timeline-block reveal">
+        <div class="timeline-head"><span class="micro-label">PROJECT TIMELINE</span><span>ДЕКАБРЬ 2026</span></div>
+        <div class="timeline-line">
+          <article><i></i><span>10-е числа декабря</span><strong>Старт</strong><p>Выбор направления и формирование концепции.</p></article>
+          <article><i></i><span>Первая неделя</span><strong>Основной UX</strong><p>Меню, корзина, навигация, состояния интерфейса.</p></article>
+          <article><i></i><span>Вторая неделя</span><strong>Полировка</strong><p>Лупа, WebGL, адаптивность, исправление ошибок.</p></article>
+          <article><i></i><span>20-е числа</span><strong>Публикация</strong><p>Финальные проверки и деплой на GitHub Pages.</p></article>
+        </div>
+        <p class="timeline-footnote">Сроки приблизительные: точную дату завершения я не фиксировал. Вся разработка заняла ориентировочно одну-две недели.</p>
+      </div>
+    </section>
+
+    <section class="section-wrap challenges-section section-space" aria-labelledby="challenges-title">
+      <div class="section-heading reveal">
+        <p class="eyebrow"><span class="sparkle" aria-hidden="true">✳</span> 06 / CHALLENGES & SOLUTIONS</p>
+        <h2 id="challenges-title">Сложности, которые<br><em>сделали проект сильнее.</em></h2>
+        <p class="section-lead">Самые заметные проблемы возникали не в статичной вёрстке, а на пересечении анимаций, адаптивности и поведения интерфейса.</p>
+      </div>
+      <div class="challenge-grid">
+        <article class="challenge-card reveal"><span class="challenge-index">01</span><span class="micro-label">INTERACTIVE LENS</span><h3>Лупа теряла стабильность</h3><p>В одной из итераций увеличенный слой через некоторое время срывался и переставал вести себя предсказуемо.</p><div class="challenge-solution"><b>Что я изменил</b><p>Пересобрал последовательность исчезновения и добавил плавное осветление, чтобы лупа завершала состояние без резкого сброса.</p></div></article>
+        <article class="challenge-card reveal"><span class="challenge-index">02</span><span class="micro-label">WEBGL & FALLBACK</span><h3>3D-молоко не складывалось</h3><p>Ранние варианты выглядели как серое пятно или белая размытая масса, а в некоторых сборках всплеск заходил на сам продукт.</p><div class="challenge-solution"><b>Что я изменил</b><p>Постепенно уточнял форму, свет, капли и слои; отдельно добавил прозрачный локальный fallback для браузеров без WebGL.</p></div></article>
+        <article class="challenge-card reveal"><span class="challenge-index">03</span><span class="micro-label">LIQUID GLASS</span><h3>Стеклянные границы ломались</h3><p>Бордеры исчезали, отступы внезапно увеличивались, а блоки и кнопки могли смещаться относительно своей композиции.</p><div class="challenge-solution"><b>Что я изменил</b><p>Проверял каждую итерацию на реальном интерфейсе, выравнивал размеры и слои, пока панели не стали вести себя стабильно.</p></div></article>
+        <article class="challenge-card reveal"><span class="challenge-index">04</span><span class="micro-label">BREAKPOINT LOGIC</span><h3>Между режимами возник разрыв</h3><p>Начало desktop-режима и конец mobile-режима не совпадали по ширине. В промежутке часть анимаций и стилей оказывалась вне обоих наборов правил.</p><div class="challenge-solution"><b>Что я изменил</b><p>Согласовал точки переключения и заново проверил поведение при изменении ширины окна, включая переходные размеры.</p></div></article>
+        <article class="challenge-card reveal"><span class="challenge-index">05</span><span class="micro-label">MOBILE PERFORMANCE</span><h3>Мобильная версия требовала другого подхода</h3><p>Главный продукт выглядел иначе, а карусель и переключение состояний ломались при узком экране и касаниях.</p><div class="challenge-solution"><b>Что я изменил</b><p>Перестроил компоновку и управление под вертикальный экран, а тяжёлый WebGL и часть декоративных эффектов отключил на телефонах.</p></div></article>
+        <article class="challenge-card challenge-card-note reveal"><span class="challenge-index">↗</span><span class="micro-label">WHAT I LEARNED</span><h3>Интерфейс нужно проверять в движении</h3><p>Для меня главным выводом стало то, что эффект может выглядеть правильно в одном кадре и ломаться после нескольких секунд взаимодействия. Поэтому я проверял не только внешний вид, но и переходы между состояниями.</p></article>
+      </div>
+    </section>
+
+    <section class="section-wrap architecture-section section-space" aria-labelledby="architecture-title">
+      <div class="architecture-heading reveal">
+        <div><p class="eyebrow"><span class="sparkle" aria-hidden="true">✳</span> 07 / UNDER THE HOOD</p><h2 id="architecture-title">Небольшой стек.<br><em>Без лишней тяжести.</em></h2></div>
+        <p>Я сохранил проект полностью статическим: он быстро публикуется на GitHub Pages, не требует серверного окружения и не зависит от сторонних runtime-библиотек.</p>
+      </div>
+      <div class="stack-panel glass-card reveal">
+        <div class="stack-table">
+          <div><span>HTML5</span><p>Семантическая структура и доступные элементы интерфейса.</p><b>STRUCTURE</b></div>
+          <div><span>CSS3</span><p>Адаптивная сетка, glassmorphism, состояния, анимации и reduced motion.</p><b>VISUAL SYSTEM</b></div>
+          <div><span>Vanilla JS</span><p>ES Modules, каталог, навигация, карусель, корзина и интерактивная лупа.</p><b>INTERACTION</b></div>
+          <div><span>WebGL 1.0</span><p>Собственная процедурная сцена молочного всплеска и локальный fallback.</p><b>3D LAYER</b></div>
+          <div><span>Node.js</span><p>Проверки синтаксиса и встроенный test runner.</p><b>QUALITY</b></div>
+          <div><span>GitHub Actions</span><p>Автоматическая публикация статического сайта на GitHub Pages.</p><b>DEPLOYMENT</b></div>
+        </div>
+        <div class="stack-foot"><span>NO FRAMEWORK</span><span>NO EXTERNAL RUNTIME LIBRARIES</span><span>STATIC HOSTING</span></div>
+      </div>
+      <div class="architecture-notes">
+        <article class="reveal"><span class="micro-label">PRIVACY</span><h3>Я не добавлял трекеры</h3><p>Сторонняя аналитика и рекламные скрипты не используются. Корзина живёт в памяти вкладки. Согласие на необязательную загрузку внешних шрифтов сохраняется отдельно в localStorage; это не рекламный cookie-трекер.</p></article>
+        <article class="reveal"><span class="micro-label">INDEXING</span><h3>Индексация отключена намеренно</h3><p>В исходном сайте стоят meta-директивы `noindex, nofollow, noarchive`. Я оставил их осознанно и не включал индексацию ради тестов SEO. При этом robots.txt разрешает обход страницы, чтобы робот мог прочитать meta-тег.</p></article>
+        <article class="reveal"><span class="micro-label">STATIC LIMITS</span><h3>Без серверной части</h3><p>GitHub Pages отдаёт статические файлы. В проекте нет API, базы данных, реальной отправки заказа, платёжной системы или панели управления заведением.</p></article>
+      </div>
+    </section>
+
+    <section class="section-wrap gallery-section section-space" id="gallery" aria-labelledby="gallery-title">
+      <div class="gallery-heading reveal"><div><p class="eyebrow"><span class="sparkle" aria-hidden="true">✳</span> 08 / VISUAL ARCHIVE</p><h2 id="gallery-title">Как выглядит<br><em>результат.</em></h2></div><p>Здесь я собрал ключевые экраны опубликованного проекта. Нажми на изображение, чтобы открыть его крупнее.</p></div>
+      <div class="gallery-desktop">
+        <figure class="gallery-item gallery-item-wide reveal"><button class="image-open" type="button" data-full="assets/images/desktop-menu.png" data-caption="Desktop — меню и главный продукт"><img src="assets/images/desktop-menu.png" alt="Полный экран меню MELLOWDAY на компьютере" loading="lazy"></button><figcaption><span>01</span><b>THE MENU</b><small>DESKTOP / 1536 × 864</small></figcaption></figure>
+        <figure class="gallery-item reveal"><button class="image-open" type="button" data-full="assets/images/desktop-cart.png" data-caption="Desktop — корзина"><img src="assets/images/desktop-cart.png" alt="Корзина MELLOWDAY на компьютере" loading="lazy"></button><figcaption><span>02</span><b>THE CART</b><small>DESKTOP / 1536 × 864</small></figcaption></figure>
+        <figure class="gallery-item reveal"><button class="image-open" type="button" data-full="assets/images/desktop-contacts.png" data-caption="Desktop — контакты и футер"><img src="assets/images/desktop-contacts.png" alt="Контакты и футер MELLOWDAY на компьютере" loading="lazy"></button><figcaption><span>03</span><b>THE CONTACTS</b><small>DESKTOP / 1536 × 864</small></figcaption></figure>
+      </div>
+      <div class="early-version reveal">
+        <div class="early-copy"><span class="micro-label">FROM AN EARLY ITERATION</span><h3>Путь к финальному вкусу</h3><p>Это один из ранних вариантов уже MELLOWDAY — ещё до финальной настройки композиции, навигации и визуальной системы. На нём хорошо видно, насколько проект изменился в процессе.</p></div>
+        <button class="image-open early-image" type="button" data-full="assets/images/early-mango-glow.png" data-caption="Ранняя итерация MELLOWDAY — Mango Glow"><img src="assets/images/early-mango-glow.png" alt="Ранняя версия страницы MELLOWDAY с милкшейком Mango Glow" loading="lazy"></button>
+      </div>
+    </section>
+
+    <section class="section-wrap demo-section section-space" aria-labelledby="demo-title">
+      <div class="demo-heading reveal"><div><p class="eyebrow"><span class="sparkle" aria-hidden="true">✳</span> 09 / PRODUCT WALKTHROUGH</p><h2 id="demo-title">Небольшая прогулка<br><em>по MELLOWDAY.</em></h2></div><p>Полная демонстрация интерфейса. Видео оптимизировано для веба и хранится локально в репозитории кейса.</p></div>
+      <div class="video-frame reveal">
+        <video controls playsinline preload="metadata" poster="assets/video/demo-poster.jpg" aria-label="Видео-демонстрация сайта MELLOWDAY">
+          <source src="assets/video/mellowday-demo.mp4" type="video/mp4">
+          Ваш браузер не поддерживает встроенное видео. <a href="assets/video/mellowday-demo.mp4">Открыть MP4</a>.
+        </video>
+        <div class="video-caption"><span><i class="live-dot"></i> FULL PRODUCT WALKTHROUGH</span><span>00:29 · 960 × 540</span></div>
+      </div>
+    </section>
+
+    <section class="section-wrap results-section section-space" id="results" aria-labelledby="results-title">
+      <div class="section-heading reveal"><p class="eyebrow"><span class="sparkle" aria-hidden="true">✳</span> 10 / TESTING & RESULTS</p><h2 id="results-title">Проверка — часть<br><em>самой разработки.</em></h2><p class="section-lead">Я проверял сайт локально, на опубликованной версии и в нескольких браузерах. Отдельно запустил Lighthouse для мобильной и десктопной конфигурации.</p></div>
+      <div class="lighthouse-summary reveal">
+        <div class="lighthouse-intro"><span class="micro-label">LIGHTHOUSE / 29.12.2026</span><h3>Снимок результатов</h3><p>В конкретном запуске Lighthouse показал высокие оценки производительности и качества реализации. Но у этого результата есть важное ограничение, которое я не хочу скрывать.</p><div class="lighthouse-warning"><span aria-hidden="true">!</span><p>Во время теста автоматический просмотр остановился на окне, которое в интерфейсе называется согласием Cookie, и не прошёл дальше по сценарию. Оно объясняет необязательную загрузку Unbounded и Raleway с Google Fonts; выбор хранится в localStorage, рекламные и аналитические cookies не используются. Поэтому эти баллы нельзя считать полноценным замером всей страницы после закрытия окна и взаимодействия с сайтом.</p></div></div>
+        <div class="score-grid">
+          <div class="score-card"><span>DESKTOP</span><strong>98</strong><small>Performance</small></div>
+          <div class="score-card"><span>MOBILE</span><strong>99</strong><small>Performance</small></div>
+          <div class="score-card"><span>ACCESSIBILITY</span><strong>100</strong><small>Обе конфигурации</small></div>
+          <div class="score-card"><span>BEST PRACTICES</span><strong>100</strong><small>Обе конфигурации</small></div>
+          <div class="score-card score-card-muted"><span>SEO</span><strong>55</strong><small>Обе конфигурации</small></div>
+        </div>
+      </div>
+      <div class="lighthouse-captures">
+        <figure class="lighthouse-shot reveal"><button class="image-open" type="button" data-full="assets/images/lighthouse-desktop.png" data-caption="Lighthouse — desktop run, Performance 98"><img src="assets/images/lighthouse-desktop.png" alt="Скриншот Lighthouse на компьютере: Performance 98, Accessibility 100, Best Practices 100, SEO 55" loading="lazy"></button><figcaption><b>DESKTOP RUN</b><span>Performance 98 · 29 Dec 2026</span></figcaption></figure>
+        <figure class="lighthouse-shot reveal"><button class="image-open" type="button" data-full="assets/images/lighthouse-mobile.png" data-caption="Lighthouse — mobile run, Performance 99"><img src="assets/images/lighthouse-mobile.png" alt="Скриншот Lighthouse на телефоне: Performance 99, Accessibility 100, Best Practices 100, SEO 55" loading="lazy"></button><figcaption><b>MOBILE RUN</b><span>Performance 99 · 29 Dec 2026</span></figcaption></figure>
+      </div>
+      <div class="metric-detail-grid reveal">
+        <div><span class="micro-label">DESKTOP</span><p><b>FCP</b> 0,2 с <b>LCP</b> 0,9 с <b>TBT</b> 70 мс <b>CLS</b> 0 <b>Speed Index</b> 1,4 с</p></div>
+        <div><span class="micro-label">MOBILE</span><p><b>FCP</b> 0,9 с <b>LCP</b> 2,0 с <b>TBT</b> 0 мс <b>CLS</b> 0,003 <b>Speed Index</b> 1,5 с</p></div>
+      </div>
+      <div class="testing-notes">
+        <article class="testing-card reveal"><span class="micro-label">AUTOMATED CHECKS</span><h3>Проверки проекта</h3><p>В исходном проекте я запускал проверку синтаксиса и встроенные тесты Node.js. В текущей сборке MELLOWDAY они дали 39 успешных тестов и ноль ошибок синтаксиса.</p><strong class="test-status">39 / 39 TESTS PASSED</strong></article>
+        <article class="testing-card reveal"><span class="micro-label">BROWSER CHECKS</span><h3>Ручная проверка</h3><p>Я проверял Chrome, предпросмотр Acode, Live Server в Acode, Opera GX и Firefox. В Chrome, Acode и Opera GX основные сценарии работали корректно. В Firefox остался один локальный дефект: на определённой ширине блоки могут пересекаться из-за перехода между мобильными и широкими правилами.</p><strong class="test-status test-status-neutral">1 KNOWN RESPONSIVE EDGE CASE</strong></article>
+      </div>
+      <div class="seo-note reveal"><span class="seo-mark">SEO</span><div><h3>Почему SEO — 55?</h3><p>В опубликованном MELLOWDAY я намеренно оставил директивы `noindex, nofollow, noarchive`, чтобы поисковые системы не индексировали демонстрационный проект. Поэтому низкая оценка по индексации ожидаема. Я не менял эти настройки ради более высокого балла. Остальные возможные SEO-предупреждения следует оценивать отдельно по полному отчёту.</p></div></div>
+    </section>
+
+    <section class="section-wrap scope-section section-space" aria-labelledby="scope-title">
+      <div class="section-heading reveal"><p class="eyebrow"><span class="sparkle" aria-hidden="true">✳</span> 11 / SCOPE & NEXT STEPS</p><h2 id="scope-title">Что уже есть —<br><em>и что можно развить.</em></h2></div>
+      <div class="scope-grid">
+        <article class="scope-card scope-card-done reveal"><span class="scope-kicker">СЕЙЧАС / ГОТОВО</span><h3>Интерактивный frontend-прототип</h3><ul><li>Визуальная концепция и адаптивный интерфейс.</li><li>Каталог из девяти продуктов и интерактивная карусель.</li><li>Лупа, WebGL-сцена и резервный визуальный слой.</li><li>Демонстрационная корзина и контактный экран.</li><li>Публикация на GitHub Pages.</li></ul></article>
+        <article class="scope-card scope-card-next reveal"><span class="scope-kicker">ПОТЕНЦИАЛ / СЛЕДУЮЩИЙ ЭТАП</span><h3>Коммерческая digital-услуга для бизнеса</h3><ul><li>Backend и API для реального оформления заказа.</li><li>Панель управления меню, ценами и доступностью.</li><li>Уведомления о заказах и интеграция оплаты.</li><li>Настоящие контакты, карта и юридические документы.</li><li>Платные домен и хостинг как часть сопровождения.</li></ul></article>
+      </div>
+      <p class="scope-footnote reveal">Я рассматриваю MELLOWDAY как демонстрацию B2B digital-услуги. Домен, хостинг и дальнейшее сопровождение могут стать частью коммерческого предложения, но текущая версия не является SaaS-платформой и не обрабатывает реальные заказы.</p>
+    </section>
+
+    <section class="closing-section section-wrap reveal" aria-labelledby="closing-title">
+      <div class="closing-spark" aria-hidden="true">✳</div>
+      <p class="eyebrow">A LITTLE PAUSE FOR A BIG IDEA</p>
+      <h2 id="closing-title">Make today<br>a little <em>sweeter.</em></h2>
+      <p>Для меня MELLOWDAY стал шагом от идеи красивого лендинга к проектированию целого цифрового сценария. Я научился точнее ставить задачи, проверять динамические интерфейсы и доводить детали до согласованного результата.</p>
+      <div class="closing-actions"><a class="button button-primary" href="https://gitsirop.github.io/mellowday/" target="_blank" rel="noopener noreferrer">Открыть MELLOWDAY <span aria-hidden="true">↗</span></a><a class="button button-glass" href="https://github.com/gitsirop/mellowday" target="_blank" rel="noopener noreferrer">Исходный репозиторий <span aria-hidden="true">↗</span></a></div>
+    </section>
+  </main>
+
+  <footer class="site-footer section-wrap">
+    <a class="footer-brand" href="#top">MELLOWDAY<span>.</span></a>
+    <div><span>CASE STUDY · 2026</span><p>Концепция, дизайн, постановка задач и контроль качества — моя работа. Код создавался при помощи ChatGPT.</p></div>
+    <a class="back-top" href="#top">Наверх ↑</a>
+  </footer>
+
+  <dialog class="lightbox" id="lightbox" aria-label="Просмотр изображения">
+    <button class="lightbox-close" type="button" aria-label="Закрыть просмотр">×</button>
+    <figure><img id="lightbox-image" src="assets/images/desktop-menu.png" alt=""><figcaption id="lightbox-caption"></figcaption></figure>
+  </dialog>
+</body>
+</html>

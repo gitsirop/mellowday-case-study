@@ -1,0 +1,11 @@
+{
+  "name": "mellowday-case-study",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Responsive case study for the MELLOWDAY digital café concept.",
+  "scripts": {
+    "check": "node --check static/js/app.js",
+    "test": "node --test tests/*.test.mjs"
+  }
+}
